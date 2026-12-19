@@ -1,0 +1,27 @@
+server:
+  port: 8091
+
+spring:
+  application:
+    name: saturn-ai-mcp-server
+  ai:
+    mcp:
+      server:
+        name: saturn-ai-mcp-server
+        version: 1.0.0
+        protocol: STATELESS
+        type: SYNC
+        annotation-scanner:
+          enabled: true
+        stateless:
+          mcp-endpoint: /mcp
+
+logging:
+  level:
+    net.myskl: DEBUG
+
+tool:
+  weather-service:
+    weatherBaseUrl: https://saturn:30088/backend/uk-weather-services
+    locationEndpoint: /v1/locations
+    weatherEndpoint: /v1/spot-data/{type}

@@ -1,24 +1,8 @@
-# Java Project Template using Maven
+# Saturn AI MCP Server
 
-A Java Project Template using Maven.
-
-This project template is assumed to be used internally on my local CI/CD environment. It can be done by
-- Using internal Nexus as maven repository
-  - store build files (JAR, WAR)
-  - store docker images 
-- Using internal Jenkins to build as normal CI practices
-- Using internal Forgejo as source version control 
-
-## How to use this project template
-
-1. Create a new repo using this template or clone it
-2. Rename the JenkinsTemplate to Jenkinsfile
-3. Update the image name in the Jenkinsfile (Line 57)
-4. Update the artifactId in the pom.xml (Line 13)
-5. (Optional) Change the parent (Line 5 - 9)
-6. (Optional) Create a Dockerfile
-7. Update this README.md file
-8. Update the CHANGELOG.md
+It is a Java project for learning about MCP Server using Spring AI Packages.
+As a local MCP Server, the tools current support is list as below
+- Weather Tool via local Weather API.
 
 ## How to build
 
