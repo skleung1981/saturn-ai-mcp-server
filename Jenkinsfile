@@ -1,4 +1,3 @@
-//Please rename the file to Jenkinsfile in order to run it in the Jenkins
 pipeline {
     tools {
         maven 'DEFAULT_MAVEN'
@@ -54,7 +53,7 @@ pipeline {
             }
             steps {
                 script{
-                    def imageName = "java_maven_template"
+                    def imageName = "saturn-ai-mcp-server"
                     def gitTag = env.TAG_NAME ?: env.BRANCH_NAME
                     def cleanVersion = gitTag.replaceAll(/^v/, '')
                     def registry = "saturn:30088"
